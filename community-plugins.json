@@ -81989,5 +81989,12 @@
     "author": "agentoprimus",
     "description": "Sync starred and labelled articles from your FreshRSS server into notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "agentoprimus/obsidian-freshrss-sync"
+  },
+  {
+    "id": "html-wysiwyg-editor",
+    "name": "HTML WYSIWYG Editor",
+    "author": "duanxin926",
+    "description": "View and WYSIWYG-edit standalone HTML files while preserving original CSS, layout, relative assets, and internal vault links.",
+    "repo": "duanxin926/obsidian-html-wysiwyg-editor"
   }
 ]
